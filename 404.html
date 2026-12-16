@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#123747" name="theme-color"/>
+<title>Page introuvable | COOBRA</title>
+<style>
+:root{color-scheme:light;--ink:#123747;--teal:#07584f;--muted:#52666e;--line:#d5e0dc;--paper:#f5f8f6;--orange:#d97838}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;place-items:center;padding:1.5rem}
+main{width:min(100%,48rem);background:#fff;border:1px solid var(--line);border-radius:1.5rem;padding:clamp(1.5rem,5vw,3.5rem);box-shadow:0 18px 50px #12374712}
+.brand{display:block;width:min(17rem,70%);height:3.8rem;object-fit:contain;object-position:left center;margin:0 0 2.5rem}.brand-text{font-size:1.25rem;font-weight:900;letter-spacing:.08em;color:var(--teal);margin:0 0 2.5rem}.code{display:inline-block;color:#7a3d19;background:#fff2e8;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:800;letter-spacing:.08em}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:.9rem 0 1rem;letter-spacing:-.04em}p{color:var(--muted);max-width:60ch}.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.7rem}a{display:inline-flex;align-items:center;min-height:2.8rem;padding:.65rem 1rem;border-radius:.6rem;border:1px solid #9bbfb5;background:#f0f8f4;color:#07584f;font-weight:800;text-decoration:none}a:hover{background:#dff1e9}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+</style>
+<script>
+(function(){
+  const known=['assets','projet','recherche','questionnaire','equipe','contact','accessibilite','ressources','media','en'];
+  const parts=location.pathname.split('/').filter(Boolean);
+  let base='/';
+  const marker=parts.findIndex((part)=>known.includes(part));
+  if(marker>0){base='/'+parts.slice(0,marker).join('/')+'/';}
+  else if(marker===-1 && location.hostname.endsWith('.github.io') && parts.length>1){base='/'+parts[0]+'/';}
+  window.COOBRA_BASE=base;
+  document.addEventListener('DOMContentLoaded',()=>{
+    const languagePath=location.pathname+' '+document.referrer;
+    const english=/\/en(?:\/|\s|$)/i.test(languagePath);
+    if(english){
+      document.documentElement.lang='en';
+      document.title='Page not found | COOBRA';
+      document.querySelector('.code').textContent='ERROR 404';
+      document.querySelector('h1').textContent='This page could not be found.';
+      document.querySelector('main > p:not(.brand-text):not(.code)').textContent='The requested address does not match a page or resource on this website. Check the address or return to a main section.';
+      const labels=['Home','Research','Resources','Contact'];
+      document.querySelectorAll('[data-site-link]').forEach((link,index)=>{link.textContent=labels[index];});
+    }
+    document.querySelectorAll('[data-site-link]').forEach((link)=>{link.href=base+link.dataset.siteLink;});
+    const logo=document.getElementById('coobra-brand');
+    logo.src=base+'assets/coobra-logo-original.png';
+    logo.addEventListener('load',()=>{logo.hidden=false;document.getElementById('coobra-brand-text').hidden=true;},{once:true});
+  });
+})();
+</script>
+</head>
+<body>
+<main>
+<img alt="COOBRA" class="brand" hidden="" id="coobra-brand"/><p class="brand-text" id="coobra-brand-text">COOBRA</p>
+<p class="code">ERREUR 404</p>
+<h1>Cette page est introuvable.</h1>
+<p>L’adresse demandée ne correspond à aucune page ou ressource disponible sur le site. Vérifiez l’adresse ou revenez à une rubrique principale.</p>
+<nav aria-label="Navigation" class="actions">
+<a data-site-link="" href="/">Accueil</a>
+<a data-site-link="recherche/" href="/recherche/">Recherche</a>
+<a data-site-link="ressources/" href="/ressources/">Ressources</a>
+<a data-site-link="contact/" href="/contact/">Contact</a>
+</nav>
+</main>
+</body>
+</html>

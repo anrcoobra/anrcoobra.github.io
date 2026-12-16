@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+<title id="title">Symbole COOBRA</title><desc id="desc">Deux ensembles de points reliés par un pont central.</desc>
+<rect x="1" y="1" width="62" height="62" rx="18" fill="#123747"/>
+<g fill="none" stroke="#9ED8C5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13 21h10c6 0 9 4 9 11s3 11 9 11h10"/>
+<path d="M13 43h10c6 0 9-4 9-11s3-11 9-11h10"/>
+</g><g fill="#F2B36A"><circle cx="13" cy="21" r="4"/><circle cx="13" cy="43" r="4"/><circle cx="51" cy="21" r="4"/><circle cx="51" cy="43" r="4"/></g>
+<circle cx="32" cy="32" r="4" fill="#fff"/>
+</svg>

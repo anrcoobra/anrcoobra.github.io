@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 390" role="img" aria-labelledby="coobraTitle coobraDesc">
+<title id="coobraTitle">COOBRA — Coopération Voyants et Déficients Visuels</title>
+<desc id="coobraDesc">Reconstitution vectorielle du logo COOBRA observé sur le site du projet : lettres CO en bleu nuit, BRA en vert, sous-titre, points braille stylisés et tracé évoquant un signal.</desc>
+<g font-family="Georgia, 'Times New Roman', serif" font-weight="400" letter-spacing="3">
+  <text x="24" y="137" font-size="148" fill="#10243d">COO</text>
+  <text x="316" y="137" font-size="148" fill="#087d55">BRA</text>
+</g>
+<text x="30" y="204" font-family="Georgia, 'Times New Roman', serif" font-size="39" fill="#f5f0e5" stroke="#10243d" stroke-width="1.5" paint-order="stroke">Coopération Voyants &amp; Déficients Visuels</text>
+<g fill="#17546a" stroke="#e9f1ef" stroke-width="2.5">
+  <circle cx="52" cy="244" r="11"/><circle cx="52" cy="277" r="11"/><circle cx="52" cy="310" r="11"/>
+  <circle cx="103" cy="244" r="11"/><circle cx="103" cy="277" r="11"/>
+  <circle cx="154" cy="244" r="11"/><circle cx="154" cy="277" r="11"/><circle cx="154" cy="310" r="11"/>
+  <circle cx="226" cy="244" r="11"/><circle cx="226" cy="277" r="11"/>
+  <circle cx="277" cy="244" r="11"/><circle cx="277" cy="277" r="11"/><circle cx="277" cy="310" r="11"/>
+  <circle cx="328" cy="244" r="11"/><circle cx="328" cy="277" r="11"/>
+  <circle cx="379" cy="244" r="11"/><circle cx="379" cy="277" r="11"/><circle cx="379" cy="310" r="11"/>
+  <circle cx="430" cy="244" r="11"/><circle cx="430" cy="277" r="11"/>
+</g>
+<path d="M30 352 H675 l12 -1 9 -9 10 18 11 -24 12 41 13 -67 13 83 14 -47 12 6 13 -12 12 11 20 1 H1030" fill="none" stroke="#087d55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

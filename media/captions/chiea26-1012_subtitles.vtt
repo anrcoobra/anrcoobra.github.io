@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.575
+Hello everyone.
+
+2
+00:00:01.575 --> 00:00:06.775
+Madjid and I are from LIRIS Lab at Lyon 1 Claude Bernard University - France.
+
+3
+00:00:06.775 --> 00:00:08.550
+In this presentation,
+
+4
+00:00:08.550 --> 00:00:13.675
+we want to argue for a shift — from what we call interface engineering to something more fundamental:
+
+5
+00:00:13.675 --> 00:00:16.199
+perceptual integration engineering.
+
+6
+00:00:17.199 --> 00:00:19.899
+Multimodal systems combining audio,
+
+7
+00:00:19.899 --> 00:00:20.974
+haptics,
+
+8
+00:00:20.974 --> 00:00:28.024
+and tactile channels are today the dominant approach to making STEM content accessible for blind and visually impaired users.
+
+9
+00:00:28.024 --> 00:00:30.474
+Yet despite more than a decade of research,
+
+10
+00:00:30.474 --> 00:00:33.375
+users still report high cognitive effort,
+
+11
+00:00:33.375 --> 00:00:35.725
+difficulty forming mental models,
+
+12
+00:00:35.725 --> 00:00:38.325
+and limited adoption outside the lab.
+
+13
+00:00:38.325 --> 00:00:40.725
+The standard response has been simple:
+
+14
+00:00:40.725 --> 00:00:43.100
+add more channels — more modalities,
+
+15
+00:00:43.100 --> 00:00:44.524
+more sensors,
+
+16
+00:00:44.524 --> 00:00:45.875
+more outputs.
+
+17
+00:00:45.875 --> 00:00:48.200
+We call this the Additive Fallacy:
+
+18
+00:00:48.200 --> 00:00:52.300
+the assumption that more modalities automatically improve accessibility.
+
+19
+00:00:52.300 --> 00:00:53.600
+In practice,
+
+20
+00:00:53.600 --> 00:00:55.725
+when modalities are simply stacked,
+
+21
+00:00:55.725 --> 00:00:59.075
+users must perform the integration themselves — mentally,
+
+22
+00:00:59.075 --> 00:01:02.950
+in real time — on top of already demanding STEM content.
+
+23
+00:01:02.950 --> 00:01:06.075
+The core challenge is therefore not the number of channels,
+
+24
+00:01:06.075 --> 00:01:08.075
+but how they are orchestrated.
+
+25
+00:01:08.075 --> 00:01:09.350
+And currently,
+
+26
+00:01:09.350 --> 00:01:15.075
+the field lacks tools to measure whether a system truly integrates modalities or merely accumulates them.
+
+27
+00:01:16.075 --> 00:01:17.475
+To address this,
+
+28
+00:01:17.475 --> 00:01:24.050
+we analyzed 66 peer-reviewed systems published between 2015 and 2025 — covering mathematics,
+
+29
+00:01:24.050 --> 00:01:25.375
+diagrams,
+
+30
+00:01:25.375 --> 00:01:27.125
+data visualization,
+
+31
+00:01:27.125 --> 00:01:32.050
+and 3D models — all evaluated with blind or visually impaired participants.
+
+32
+00:01:32.050 --> 00:01:34.300
+One observation from the corpus:
+
+33
+00:01:34.300 --> 00:01:37.325
+audio dominates nearly half of all modalities,
+
+34
+00:01:37.325 --> 00:01:44.150
+while tactile and haptic approaches remain comparatively rare despite their potential advantages for spatial STEM information.
+
+35
+00:01:44.150 --> 00:01:49.650
+Each system was evaluated using a five-dimension framework grounded in cognitive science:
+
+36
+00:01:49.650 --> 00:01:51.625
+Temporal Synchronization,
+
+37
+00:01:51.625 --> 00:01:53.400
+Semantic Integration,
+
+38
+00:01:53.400 --> 00:01:55.350
+Topological Fidelity,
+
+39
+00:01:55.350 --> 00:01:57.075
+Modal Appropriateness,
+
+40
+00:01:57.075 --> 00:01:58.950
+and Measured Performance.
+
+41
+00:01:58.950 --> 00:02:03.200
+Synchronization and Integration together represent half of the total score,
+
+42
+00:02:03.200 --> 00:02:06.800
+because orchestration is the central question we want to measure.
+
+43
+00:02:06.800 --> 00:02:09.550
+Two independent raters coded the systems,
+
+44
+00:02:09.550 --> 00:02:12.825
+with strong agreement — an ICC of 0.92.
+
+45
+00:02:13.825 --> 00:02:16.925
+The results revealed three distinct design regimes.
+
+46
+00:02:16.925 --> 00:02:17.900
+First,
+
+47
+00:02:17.900 --> 00:02:24.474
+Additive systems — about 38% of the corpus — with very low synchronization and weak semantic alignment.
+
+48
+00:02:24.474 --> 00:02:25.449
+Second,
+
+49
+00:02:25.449 --> 00:02:27.099
+Augmentative systems,
+
+50
+00:02:27.099 --> 00:02:30.099
+where some coordination exists but remains partial.
+
+51
+00:02:30.099 --> 00:02:32.500
+And finally Integrative systems,
+
+52
+00:02:32.500 --> 00:02:34.699
+only about a quarter of the corpus,
+
+53
+00:02:34.699 --> 00:02:38.399
+where modalities are tightly synchronized and semantically coherent.
+
+54
+00:02:38.399 --> 00:02:39.824
+Encouragingly,
+
+55
+00:02:39.824 --> 00:02:44.250
+integrative designs have grown in the last decade — but they remain the minority.
+
+56
+00:02:44.250 --> 00:02:50.800
+The separation between additive and integrative systems is extremely large statistically — over six standard deviations.
+
+57
+00:02:50.800 --> 00:02:53.225
+These are not points on a continuum,
+
+58
+00:02:53.225 --> 00:02:55.450
+but different design paradigms.
+
+59
+00:02:56.450 --> 00:02:57.650
+However,
+
+60
+00:02:57.650 --> 00:02:59.700
+this leads to a paradox.
+
+61
+00:02:59.700 --> 00:03:02.275
+When we compare architectural quality,
+
+62
+00:03:02.275 --> 00:03:05.900
+integrative systems outperform additive ones dramatically.
+
+63
+00:03:05.900 --> 00:03:12.325
+But when we look at traditional performance metrics — task accuracy and completion time — the difference is almost invisible.
+
+64
+00:03:12.325 --> 00:03:15.450
+We call this phenomenon Differential Cognitive Yield.
+
+65
+00:03:15.450 --> 00:03:21.800
+Architecturally superior systems impose far lower cognitive costs while producing similar accuracy scores.
+
+66
+00:03:21.800 --> 00:03:24.450
+Why is this invisible in most studies?
+
+67
+00:03:24.450 --> 00:03:26.825
+Because tasks are often too easy,
+
+68
+00:03:26.825 --> 00:03:29.300
+producing ceiling-level success rates.
+
+69
+00:03:29.300 --> 00:03:33.125
+Because only a small fraction of studies measure cognitive load.
+
+70
+00:03:33.125 --> 00:03:38.224
+And because accuracy alone cannot capture the cognitive effort required to complete a task.
+
+71
+00:03:38.224 --> 00:03:46.824
+A user may exhaust their working memory on an additive system and still achieve the same score as someone using an integrative system that preserves cognitive resources.
+
+72
+00:03:47.824 --> 00:03:49.149
+For designers,
+
+73
+00:03:49.149 --> 00:03:52.274
+our analysis suggests three practical principles.
+
+74
+00:03:52.274 --> 00:03:53.249
+First:
+
+75
+00:03:53.249 --> 00:03:55.174
+stop stacking modalities.
+
+76
+00:03:55.174 --> 00:03:58.324
+More channels do not guarantee better accessibility.
+
+77
+00:03:58.324 --> 00:03:59.399
+Second:
+
+78
+00:03:59.399 --> 00:04:01.324
+measure cognitive load,
+
+79
+00:04:01.324 --> 00:04:04.324
+because accuracy alone hides user effort.
+
+80
+00:04:04.324 --> 00:04:05.625
+And third:
+
+81
+00:04:05.625 --> 00:04:07.599
+design for integration,
+
+82
+00:04:07.599 --> 00:04:13.049
+starting with precise temporal synchronization — the foundation on which coherent mental models are built.
+
+83
+00:04:13.049 --> 00:04:15.124
+This is the shift we advocate:
+
+84
+00:04:15.124 --> 00:04:18.949
+from interface engineering to perceptual integration engineering.
+
+85
+00:04:18.949 --> 00:04:22.375
+The future of accessibility is not about adding channels,
+
+86
+00:04:22.375 --> 00:04:24.750
+but about orchestrating them effectively.
+
+87
+00:04:24.750 --> 00:04:26.375
+Thank you for listening !

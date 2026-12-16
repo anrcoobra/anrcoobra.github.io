@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="t d">
+<title id="t">Représentation de la coopération multimodale</title><desc id="d">Des points, des lignes et des formes relient le braille, l'audio, les documents et la coopération humaine.</desc>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9ED8C5"/><stop offset="1" stop-color="#F2B36A"/></linearGradient></defs>
+<circle cx="260" cy="210" r="154" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="1.5" stroke-dasharray="5 9"/>
+<circle cx="260" cy="210" r="104" fill="none" stroke="#ffffff" stroke-opacity=".23" stroke-width="1.5"/>
+<g stroke="#9ed8c5" stroke-width="3" stroke-opacity=".85" fill="none"><path d="M260 210 128 105M260 210 392 105M260 210 128 315M260 210 392 315M128 105 392 105M128 315 392 315"/></g>
+<g fill="#ffffff" stroke="#9ed8c5" stroke-width="4"><circle cx="128" cy="105" r="37"/><circle cx="392" cy="105" r="37"/><circle cx="128" cy="315" r="37"/><circle cx="392" cy="315" r="37"/></g>
+<circle cx="260" cy="210" r="70" fill="url(#g)"/>
+<g fill="#123747"><circle cx="240" cy="190" r="6"/><circle cx="260" cy="190" r="6"/><circle cx="280" cy="190" r="6"/><circle cx="240" cy="210" r="6"/><circle cx="260" cy="210" r="6"/><circle cx="280" cy="210" r="6"/><circle cx="240" cy="230" r="6"/><circle cx="260" cy="230" r="6"/><circle cx="280" cy="230" r="6"/></g>
+<g fill="#123747" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle"><text x="128" y="111">BR</text><text x="392" y="111">AUDIO</text><text x="128" y="321">IA</text><text x="392" y="321">COOP.</text></g>
+</svg>

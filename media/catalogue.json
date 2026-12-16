@@ -1,0 +1,158 @@
+{
+    "schemaVersion":  1,
+    "files":  [
+                  {
+                      "file":  "audio/Coobra_P%2BQ_en.mp3",
+                      "name":  "Coobra P%2BQ en",
+                      "extension":  ".mp3",
+                      "category":  "audio"
+                  },
+                  {
+                      "file":  "captions/chiea26-1012_subtitles.vtt",
+                      "name":  "chiea26 1012 subtitles",
+                      "extension":  ".vtt",
+                      "category":  "captions"
+                  },
+                  {
+                      "file":  "captions/csedu2026.vtt",
+                      "name":  "csedu2026",
+                      "extension":  ".vtt",
+                      "category":  "captions"
+                  },
+                  {
+                      "file":  "images/logo_LIRIS.png",
+                      "name":  "logo LIRIS",
+                      "extension":  ".png",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "images/Logo-standard.png",
+                      "name":  "Logo standard",
+                      "extension":  ".png",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "images/logocoobra.png",
+                      "name":  "logocoobra",
+                      "extension":  ".png",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "images/logocoobra.png.avif",
+                      "name":  "logocoobra.png",
+                      "extension":  ".avif",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "images/logoNat.png",
+                      "name":  "logoNat",
+                      "extension":  ".png",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "images/UL1_Logo1-couleur-RVB-120.svg",
+                      "name":  "UL1 Logo1 couleur RVB 120",
+                      "extension":  ".svg",
+                      "category":  "images"
+                  },
+                  {
+                      "file":  "presentations/handicap-2026-ancre-flux.html",
+                      "name":  "handicap 2026 ancre flux",
+                      "extension":  ".html",
+                      "category":  "presentations"
+                  },
+                  {
+                      "file":  "presentations/handicap-2026-partenariat-coobra.html",
+                      "name":  "handicap 2026 partenariat coobra",
+                      "extension":  ".html",
+                      "category":  "presentations"
+                  },
+                  {
+                      "file":  "protocols/materiaux-slr1-bvi-stem.zip",
+                      "name":  "materiaux slr1 bvi stem",
+                      "extension":  ".zip",
+                      "category":  "protocols"
+                  },
+                  {
+                      "file":  "protocols/protocole-slr1-bvi-stem.pdf",
+                      "name":  "protocole slr1 bvi stem",
+                      "extension":  ".pdf",
+                      "category":  "protocols"
+                  },
+                  {
+                      "file":  "publications/agentivite-epistemique-ihm-2026.pdf",
+                      "name":  "agentivite epistemique ihm 2026",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/agentivite-epistemique-ihm-2026-hal.pdf",
+                      "name":  "agentivite epistemique ihm 2026 hal",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/ancre-et-flux.pdf",
+                      "name":  "ancre et flux",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/beyond-additive-design-chi-2026.pdf",
+                      "name":  "beyond additive design chi 2026",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/orchestration-multimodale-ihm-2026.pdf",
+                      "name":  "orchestration multimodale ihm 2026",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/orchestration-multimodale-ihm-2026-hal.pdf",
+                      "name":  "orchestration multimodale ihm 2026 hal",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/partenariat-epistemique-coobra.pdf",
+                      "name":  "partenariat epistemique coobra",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/technical-capability-fallacy-csedu-2026.pdf",
+                      "name":  "technical capability fallacy csedu 2026",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "publications/verification-gap-w4a-2026.pdf",
+                      "name":  "verification gap w4a 2026",
+                      "extension":  ".pdf",
+                      "category":  "publications"
+                  },
+                  {
+                      "file":  "slides/ihm-2026.pdf",
+                      "name":  "ihm 2026",
+                      "extension":  ".pdf",
+                      "category":  "slides"
+                  },
+                  {
+                      "file":  "video/chiea26-1012_poster_video.mp4",
+                      "name":  "chiea26 1012 poster video",
+                      "extension":  ".mp4",
+                      "category":  "video"
+                  },
+                  {
+                      "file":  "video/csedu2026.mp4",
+                      "name":  "csedu2026",
+                      "extension":  ".mp4",
+                      "category":  "video"
+                  }
+              ],
+    "externalVideos":  [
+
+                       ]
+}
