@@ -31,10 +31,24 @@
 
   const mediaBase = main.dataset.mediaBase || '';
   const catalogUrl = main.dataset.mediaCatalog || '';
-  const cleanName = (value) => String(value || '')
-    .replace(/[_-]+/g, ' ')
-    .replace(/\.[^.]+$/, '')
-    .trim();
+  const cleanName = (value) => {
+    let decoded = String(value || '');
+    try { decoded = decodeURIComponent(decoded); } catch (_) { /* Keep the original label. */ }
+    return decoded
+      .replace(/[_-]+/g, ' ')
+      .replace(/\.[^.]+$/, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  };
+  const mediaTitle = (entry) => {
+    const path = String(entry.file || '').replace(/^\/+/, '').toLowerCase();
+    if (path === 'audio/coobra_p%2bq_en.mp3') {
+      return document.documentElement.lang === 'en'
+        ? 'COOBRA project audio presentation (English)'
+        : 'Présentation audio du projet COOBRA (anglais)';
+    }
+    return cleanName(entry.title || entry.name || entry.file);
+  };
   const mediaFolderAliases = {
     'articles': 'publications',
     'diapositives': 'slides',
@@ -103,7 +117,7 @@
   const createMediaCard = (entry, kind, vttByStem) => {
     const card = document.createElement('article');
     card.className = 'media-card';
-    const title = cleanName(entry.name || entry.file);
+    const title = mediaTitle(entry);
     const heading = document.createElement('h3');
     heading.textContent = title;
     card.append(heading);
@@ -122,13 +136,18 @@
         : entry.extension === '.m4v' ? 'video/x-m4v' : 'video/mp4';
       video.append(source);
       const stem = String(entry.file).split('/').pop().replace(/\.[^.]+$/, '').toLowerCase();
+      const captionAliases = {
+        'chiea26-1012_poster_video': 'captions/chiea26-1012_subtitles.vtt',
+        'csedu2026': 'captions/csedu2026.vtt'
+      };
       const captions = vttByStem.get(stem);
-      if (captions) {
+      const explicitCaption = captionAliases[stem];
+      if (captions || explicitCaption) {
         const track = document.createElement('track');
         track.kind = 'captions';
-        track.label = 'Sous-titres';
-        track.srclang = 'fr';
-        track.src = fileUrl(captions.file);
+        track.label = 'English captions';
+        track.srclang = 'en';
+        track.src = fileUrl(explicitCaption || captions.file);
         track.default = true;
         video.append(track);
       }

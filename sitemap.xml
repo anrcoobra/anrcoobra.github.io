@@ -1,51 +1,57 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://coobra.github.io/</loc>
+    <loc>https://anrcoobra.github.io/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/projet/</loc>
+    <loc>https://anrcoobra.github.io/projet/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/recherche/</loc>
+    <loc>https://anrcoobra.github.io/recherche/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/ressources/</loc>
+    <loc>https://anrcoobra.github.io/production/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/questionnaire/</loc>
+    <loc>https://anrcoobra.github.io/ressources/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/equipe/</loc>
+    <loc>https://anrcoobra.github.io/questionnaire/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/contact/</loc>
+    <loc>https://anrcoobra.github.io/equipe/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/accessibilite/</loc>
+    <loc>https://anrcoobra.github.io/contact/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/</loc>
+    <loc>https://anrcoobra.github.io/accessibilite/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/projet/</loc>
+    <loc>https://anrcoobra.github.io/en/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/recherche/</loc>
+    <loc>https://anrcoobra.github.io/en/projet/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/resources/</loc>
+    <loc>https://anrcoobra.github.io/en/recherche/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/questionnaire/</loc>
+    <loc>https://anrcoobra.github.io/en/production/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/equipe/</loc>
+    <loc>https://anrcoobra.github.io/en/resources/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/contact/</loc>
+    <loc>https://anrcoobra.github.io/en/questionnaire/</loc>
   </url>
   <url>
-    <loc>https://coobra.github.io/en/accessibilite/</loc>
+    <loc>https://anrcoobra.github.io/en/equipe/</loc>
+  </url>
+  <url>
+    <loc>https://anrcoobra.github.io/en/contact/</loc>
+  </url>
+  <url>
+    <loc>https://anrcoobra.github.io/en/accessibilite/</loc>
   </url>
 </urlset>

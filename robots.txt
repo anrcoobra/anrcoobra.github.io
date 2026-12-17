@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://coobra.github.io/sitemap.xml
+Sitemap: https://anrcoobra.github.io/sitemap.xml

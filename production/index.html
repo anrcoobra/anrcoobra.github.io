@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#123747" name="theme-color"/>
+<meta content="Les outils et productions associés au projet COOBRA : NatBraille, FOCAL, ARCKit et CoobraTAB." name="description"/>
+<meta content="light" name="color-scheme"/>
+<title>Outils et productions | COOBRA</title>
+<link href="../assets/coobra-mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="../assets/style.css" rel="stylesheet"/>
+<script defer="" src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header"><div class="header-inner">
+<a aria-label="COOBRA — Accueil" class="brand" href="../"><img alt="" data-fallback="../assets/coobra-mark.svg" src="../assets/coobra-logo-original.png"/></a>
+<div class="nav-area"><nav aria-label="Navigation principale" class="main-nav"><ul>
+<li><a href="../">Accueil</a></li><li><a href="../projet/">Le projet</a></li><li><a href="../recherche/">Recherche</a></li><li><a aria-current="page" href="./">Outils</a></li><li><a href="../questionnaire/">Enquête</a></li><li><a href="../equipe/">Équipe</a></li><li><a href="../contact/">Contact</a></li>
+</ul></nav><div aria-label="Langue du site" class="language"><a aria-label="Read this page in English" href="../en/production/" hreflang="en" lang="en">EN</a><span aria-current="page" lang="fr">FR</span></div></div>
+</div></header>
+<main id="main">
+<nav aria-label="Fil d’Ariane" class="breadcrumb"><a href="../">Accueil</a> <span aria-hidden="true">/</span> <span aria-current="page">Outils et productions</span></nav>
+<header class="page-head"><p class="eyebrow">Prototypes · plateformes · instruments de recherche</p><h1>Outils et productions</h1><p class="intro">Cette page présente les logiciels, plateformes et instruments issus des travaux du projet COOBRA ou mobilisés dans son écosystème. Ils n’ont pas tous le même statut : certains sont déjà accessibles, d’autres sont des instruments de recherche ou des prototypes en développement.</p></header>
+<section aria-labelledby="editing-tools" class="section">
+<div class="section-head"><p class="eyebrow">Édition et transcription</p><h2 id="editing-tools">Un socle pour les documents en noir et en braille</h2><p class="lead">Le projet s’appuie sur des outils existants et étudie leur extension vers des usages collaboratifs et multimodaux.</p></div>
+<article class="publication">
+<span class="category">Plateforme existante · Logiciel libre</span><h3>NatBraille</h3>
+<p>NatBraille est un éditeur web open source consacré aux documents scientifiques en caractères imprimés et en braille. Développé dans l’écosystème du LIRIS et de l’Université Lyon 1, il constitue une base technologique sur laquelle COOBRA s’appuie pour étudier de nouvelles fonctions de coopération.</p>
+<p>La plateforme permet notamment de saisir et d’éditer des documents (texte, équations et tableaux simples) et de transcrire en temps réel du noir vers le braille.</p>
+<p><strong>Prolongements étudiés dans COOBRA</strong></p><ul><li>Édition collaborative synchrone entre plusieurs personnes, voyantes ou non-voyantes ;</li><li>mécanismes d’awareness multimodale, avec des retours adaptés aux activités partagées ;</li><li>prise en charge avancée des formules scientifiques.</li></ul>
+<div class="link-row"><a class="resource-link" href="https://natbraille.univ-lyon1.fr/" rel="noopener noreferrer" target="_blank">Accéder à NatBraille <span aria-hidden="true">↗</span></a><a class="resource-link" href="https://natbraille.org/index.php?article=aide%2Findex.php&amp;lang=fr" rel="noopener noreferrer" target="_blank">Consulter la documentation <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section aria-labelledby="diagnostic-tools" class="section">
+<div class="section-head"><p class="eyebrow">Diagnostic et analyse</p><h2 id="diagnostic-tools">Évaluer l’adéquation des outils aux objectifs d’apprentissage</h2><p class="lead">Ces instruments relient les caractéristiques techniques des technologies d’assistance aux objectifs pédagogiques, aux contextes éducatifs et aux besoins d’exploration scientifique.</p></div>
+<div class="grid">
+<article class="publication">
+<span class="category">Version 1.0 disponible · Code source ouvert · Licence MIT</span><h3>FOCAL — Framework for Objective-Context ALignment</h3>
+<p>FOCAL est un outil de diagnostic qui évalue l’adéquation d’une technologie éducative STEM destinée à des apprenants aveugles ou malvoyants à un couple formé par un objectif d’apprentissage et un contexte éducatif.</p>
+<p>Il s’appuie sur une matrice 4 × 34 × 3, issue de l’analyse thématique de 25 études empiriques, et sur un protocole de décision en cinq étapes. L’une de ces étapes est éliminatoire : l’absence d’une caractéristique essentielle suffit à signaler un risque pédagogique.</p>
+<ul><li>Identification des objectifs d’apprentissage (fluidité procédurale, compréhension conceptuelle, raisonnement analytique ou expression créative) ;</li><li>prise en compte du niveau éducatif et des contraintes institutionnelles ;</li><li>consultation des caractéristiques essentielles et des barrières d’adoption ;</li><li>vérification des mesures d’atténuation et génération d’un rapport exportable en PDF.</li></ul>
+<p><strong>État d’avancement.</strong> La version 1.0 est disponible en accès libre. Une phase ultérieure, soumise à approbation éthique, prévoit d’étudier la validité empirique de certaines cellules théoriques de la matrice.</p>
+<div class="link-row"><a class="resource-link" href="https://gitlab.liris.cnrs.fr/coobra/focal" rel="noopener noreferrer" target="_blank">Code source sur GitLab <span aria-hidden="true">↗</span></a><a class="resource-link" href="https://hal.science/hal-05754052" rel="noopener noreferrer" target="_blank">Notice HAL <span aria-hidden="true">↗</span></a><a class="resource-link" href="https://www.scitepress.org/PublishedPapers/2026/149506/" rel="noopener noreferrer" target="_blank">Article associé (CSEDU 2026) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="publication">
+<span class="category">Instrument de recherche · Plateforme en préparation</span><h3>ARCKit — ARC Knowledge &amp; Inspection Toolkit</h3>
+<p>ARCKit est une plateforme conçue pour l’évaluation diagnostique et l’exploration de systèmes d’accessibilité STEM multimodaux. Elle opérationnalise les résultats des revues systématiques et des études empiriques menées dans COOBRA.</p>
+<p>Son corpus de référence rassemble 66 systèmes documentés dans la littérature (2015–2025). La plateforme vise à rendre ces connaissances consultables aussi bien par des personnes non spécialistes que par des chercheurs et des concepteurs.</p>
+<ul><li>Recherche d’outils adaptés et consultation de fiches en langage clair ;</li><li>évaluation et comparaison à l’aide d’une grille diagnostique ;</li><li>exploration du corpus avec des filtres par domaine, plateforme et type d’étude ;</li><li>présentation des résultats, notamment sous forme de graphiques radar, avec une attention portée à l’accessibilité.</li></ul>
+<p><strong>État d’avancement.</strong> ARCKit est un instrument de recherche du projet. Les accès à la plateforme en ligne et au dépôt source seront indiqués lorsqu’ils seront publiquement disponibles.</p>
+<div class="link-row"><a class="resource-link" href="../recherche/">Consulter les travaux scientifiques</a></div>
+</article>
+</div>
+</section>
+<section aria-labelledby="prototypes" class="section">
+<div class="section-head"><p class="eyebrow">Exploration conversationnelle</p><h2 id="prototypes">Interagir avec des tableaux de données complexes</h2></div>
+<article class="publication">
+<span class="category">Prototype de recherche · En développement</span><h3>CoobraTAB — Conversational Object-Oriented BLV Reasoning Agent for TABles</h3>
+<p>CoobraTAB explore une interaction conversationnelle permettant à des personnes aveugles ou malvoyantes d’interroger et d’analyser des tableaux de données complexes (financiers, épidémiologiques ou scientifiques) en langage naturel.</p>
+<p>Le système vise à traiter des tableaux provenant de formats variés — HTML, images numérisées, PDF ou CSV — et à en reconstruire la structure sémantique : en-têtes hiérarchiques, cellules fusionnées et relations de totalisation.</p>
+<ul><li>Dialogue en plusieurs tours et prise en compte des références au contexte ;</li><li>questions de comparaison, de filtrage et d’analyse de tendances ;</li><li>adaptation au profil et aux préférences d’exploration de la personne ;</li><li>sorties vocales pensées pour les lecteurs d’écran et prise en compte du braille mathématique ;</li><li>réponses ancrées dans les données du tableau.</li></ul>
+<p><strong>État d’avancement.</strong> Des prototypes sont en cours de développement. Le protocole d’évaluation prévoit plusieurs phases, de l’étude formative à la comparaison entre formats.</p>
+</article>
+</section>
+<section class="section"><div class="callout"><strong>Des outils complémentaires, pas une solution unique.</strong><p>NatBraille fournit un socle d’édition et de transcription ; FOCAL et ARCKit soutiennent le diagnostic et l’analyse ; CoobraTAB explore l’interaction avec les données tabulaires. Leur développement s’inscrit dans une même démarche de recherche participative sur l’accès aux contenus scientifiques et la coopération.</p><p><a href="../recherche/">Voir les publications et résultats scientifiques</a> · <a href="../equipe/">Découvrir le consortium</a></p></div></section>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><div class="footer-brand"><img alt="Logo COOBRA" data-fallback="../assets/coobra-mark.svg" src="../assets/coobra-logo-original.png"/></div><p>Recherche participative sur l’accès aux contenus scientifiques et la coopération.</p></div>
+<div><h2>Consortium</h2><p><a href="../projet/#partenaires">Partenaires du projet</a></p></div>
+<div><h2>Ressources institutionnelles</h2><ul class="footer-links"><li><a href="https://liris.cnrs.fr/" rel="noopener noreferrer" target="_blank">Laboratoire LIRIS</a></li><li><a href="https://anr.fr/" rel="noopener noreferrer" target="_blank">ANR</a></li><li><a href="https://hal.science/" rel="noopener noreferrer" target="_blank">Archive ouverte HAL</a></li></ul><p><a href="../accessibilite/">Accessibilité</a></p></div>
+</div><div class="footer-note">COOBRA · Projet de recherche ANR SAPS · <span data-current-year="">2026</span></div></footer>
+</body>
+</html>
